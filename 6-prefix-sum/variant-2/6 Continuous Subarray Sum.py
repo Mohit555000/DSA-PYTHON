@@ -13,6 +13,10 @@ class Solution:
                     return flag
         return flag
 
+#local_sum starts at nums[i], and j starts at i + 1. So every subarray checked has at least 2 elements.
+
+#Slow part: for every i, it re-adds the same numbers.
+
 # Time complexity = O(n^2) where n is the number of elements in nums
 # Space complexity = O(1)
 
